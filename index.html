@@ -1,0 +1,352 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Hemanth G - Portfolio</title>
+
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+    <!-- Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+
+    <!-- CSS -->
+    <style>
+        body {
+            margin: 0;
+            font-family: "Poppins", sans-serif;
+            background: #ffffff;
+            color: #333;
+            overflow-x: hidden;
+        }
+
+        /* THEME COLORS */
+        :root {
+            --primary: #15c7b5;
+            --dark: #0f0f0f;
+        }
+
+        /* Header */
+        #header {
+            background: var(--primary);
+            padding: 60px 20px;
+            text-align: center;
+            color: white;
+        }
+
+        #header img {
+            width: 180px;
+            height: 180px;
+            border-radius: 50%;
+            border: 5px solid white;
+            object-fit: cover;
+            animation: fadeIn 1s ease;
+        }
+
+        #header h1 {
+            margin: 20px 0 5px;
+            font-size: 42px;
+            font-weight: 700;
+        }
+
+        #header h3 {
+            font-weight: 300;
+            opacity: 0.9;
+        }
+
+        .buttons {
+            margin-top: 20px;
+        }
+
+        .buttons a {
+            padding: 12px 24px;
+            margin: 5px;
+            border-radius: 30px;
+            color: white;
+            border: 2px solid white;
+            text-decoration: none;
+            transition: 0.3s;
+        }
+
+        .buttons a:hover {
+            background: white;
+            color: var(--primary);
+        }
+
+        /* Section Wrapper */
+        .section {
+            padding: 70px 10vw;
+        }
+
+        .section h2 {
+            text-align: center;
+            font-size: 32px;
+            color: var(--primary);
+            margin-bottom: 40px;
+        }
+
+        /* About */
+        #about .about-wrapper {
+            display: flex;
+            gap: 40px;
+            align-items: center;
+            flex-wrap: wrap;
+            animation: fadeIn 1.2s ease;
+            justify-content: center; /* center everything */
+        }
+
+        .about-img-center {
+            width: 100%;
+            display: flex;
+            justify-content: center;
+        }
+
+        #about img {
+            width: 350px;
+            border-radius: 15px;
+            box-shadow: 0 5px 20px rgba(0, 0, 0, 0.15);
+        }
+
+        #about p {
+            line-height: 1.6;
+            font-size: 16px;
+        }
+
+        .details-grid {
+            margin-top: 20px;
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 12px;
+            font-size: 16px;
+        }
+
+        /* Skills */
+        .skill {
+            margin-bottom: 20px;
+        }
+
+        .skill-bar {
+            width: 100%;
+            height: 10px;
+            background: #eee;
+            border-radius: 10px;
+            margin-top: 5px;
+            overflow: hidden;
+        }
+
+        .skill-bar-fill {
+            height: 10px;
+            width: 50%;
+            background: var(--primary);
+        }
+
+        /* Services */
+        .service-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+            gap: 25px;
+        }
+
+        .service-box {
+            text-align: center;
+            padding: 25px;
+            border-radius: 15px;
+            background: #f8f8f8;
+            transition: 0.3s;
+        }
+
+        .service-box i {
+            font-size: 38px;
+            color: var(--primary);
+            margin-bottom: 10px;
+        }
+
+        .service-box:hover {
+            transform: translateY(-8px);
+            box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+        }
+
+        /* Portfolio */
+        .portfolio-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 25px;
+        }
+
+        .portfolio-grid img {
+            width: 100%;
+            border-radius: 15px;
+            transition: 0.4s;
+        }
+
+        .portfolio-grid img:hover {
+            transform: scale(1.05);
+        }
+
+        /* Contact */
+        form input,
+        form textarea {
+            width: 100%;
+            padding: 12px;
+            margin: 8px 0;
+            border-radius: 8px;
+            border: 1px solid #aaa;
+            font-size: 15px;
+        }
+
+        form button {
+            width: 180px;
+            padding: 12px;
+            background: var(--primary);
+            color: white;
+            border: none;
+            border-radius: 30px;
+            cursor: pointer;
+            margin-top: 10px;
+        }
+
+        /* Footer */
+        footer {
+            background: var(--primary);
+            text-align: center;
+            padding: 20px;
+            color: white;
+            margin-top: 50px;
+        }
+
+        /* Animation */
+        @keyframes fadeIn {
+            from {
+                opacity: 0;
+                transform: translateY(30px);
+            }
+
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- HEADER -->
+    <section id="header">
+        <img src="h1.jpeg" alt="Profile Image">
+        <h1>Hemanth G</h1>
+        <h3>Student • BTech 2nd Year</h3>
+
+        <div class="buttons">
+            <a href="#">Download CV</a>
+            <a href="#">Play Video</a>
+        </div>
+    </section>
+
+    <!-- ABOUT -->
+    <section id="about" class="section">
+        <h2>ABOUT ME</h2>
+        <div class="about-wrapper">
+
+            <div class="about-img-center">
+                <img src="hemu.jpg" alt="About Image">
+            </div>
+
+            <div>
+                <p>
+                    I’m someone who enjoys exploring new things, learning through experience, and steadily building my path forward. 
+                    I like keeping life simple, staying focused on growth, and putting in the work step by step.
+                </p>
+
+                <div class="details-grid">
+                    <div><b>Name:</b> Hemanth G</div>
+                    <div><b>Birthday:</b> 25-10-2005</div>
+                    <div><b>Degree:</b> Diploma</div>
+                    <div><b>Experience:</b> 0 Years</div>
+                    <div><b>Phone:</b> 9902550302</div>
+                    <div><b>Email:</b> hemanthg9902@gmail.com</div>
+                    <div><b>Address:</b> Cbpur</div>
+                    <div><b>Freelance:</b> Available</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- SKILLS -->
+    <section id="skills" class="section">
+        <h2>MY SKILLS</h2>
+
+        <div class="skill"><b>HTML</b>
+            <div class="skill-bar">
+                <div class="skill-bar-fill"></div>
+            </div>
+        </div>
+
+        <div class="skill"><b>Python</b>
+            <div class="skill-bar">
+                <div class="skill-bar-fill"></div>
+            </div>
+        </div>
+
+        <div class="skill"><b>Video Editing</b>
+            <div class="skill-bar">
+                <div class="skill-bar-fill"></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- SERVICES -->
+    <section id="services" class="section">
+        <h2>MY SERVICES</h2>
+
+        <div class="service-grid">
+            <div class="service-box"><i class="fas fa-video"></i><h4>Video Editing</h4></div>
+            <div class="service-box"><i class="fas fa-gamepad"></i><h4>Gaming</h4></div>
+            <div class="service-box"><i class="fas fa-fire"></i><h4>Roasting</h4></div>
+            <div class="service-box"><i class="fas fa-baseball-ball"></i><h4>Playing Cricket</h4></div>
+        </div>
+    </section>
+
+    <!-- PORTFOLIO -->
+    <section id="portfolio" class="section">
+        <h2>MY PORTFOLIO</h2>
+
+        <div class="portfolio-grid">
+            <img src="v1.jpeg">
+            <img src="b1.jpeg">
+            <img src="b3.jpeg">
+            <img src="b4.jpeg">
+            <img src="ms.jpeg">
+        </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section id="contact" class="section">
+        <h2>CONTACT ME</h2>
+
+        <form>
+            <input type="text" placeholder="Your Name" />
+            <input type="email" placeholder="Your Email" />
+            <textarea placeholder="Message" rows="5"></textarea>
+            <button>Send Message</button>
+        </form>
+    </section>
+
+   <!-- FOOTER -->
+<footer>
+    <div style="margin-bottom:15px;">
+        <a href="https://instagram.com/hemanth_07_25" target="_blank" 
+           style="color:white; font-size:28px; text-decoration:none;">
+            <i class="fab fa-instagram"></i>
+        </a>
+    </div>
+    
+    © 2025 Hemanth G. All Rights Reserved.
+</footer>
+
+
+</body>
+
+</html>
